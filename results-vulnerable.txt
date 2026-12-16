@@ -1,0 +1,31 @@
+[*] Resetting test account...
+Reset: {'balance': 1000, 'message': 'Test data reset', 'user_id': 1}
+[*] Sending 20 concurrent requests...
+
+[*] RESULTS
+Successful purchases: 20
+Rejected requests: 0
+Final balance: -13000
+Orders count: 20
+
+[*] Individual responses:
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 113, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 121, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 125, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 119, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 117, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 129, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 128, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 114, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 123, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 126, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 127, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 122, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 131, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 130, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 116, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 118, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 115, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 132, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 120, 'price': 700}
+201 {'message': 'Purchase successful', 'mode': 'vulnerable', 'observed_balance': 1000, 'order_id': 124, 'price': 700}

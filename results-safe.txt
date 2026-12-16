@@ -1,0 +1,31 @@
+[*] Resetting test account...
+Reset: {'balance': 1000, 'message': 'Test data reset', 'user_id': 1}
+[*] Sending 20 concurrent requests...
+
+[*] RESULTS
+Successful purchases: 1
+Rejected requests: 19
+Final balance: 300
+Orders count: 1
+
+[*] Individual responses:
+201 {'message': 'Purchase successful', 'mode': 'safe', 'order_id': 153, 'price': 700, 'user_id': 1}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}
+409 {'error': 'Insufficient balance or user not found'}

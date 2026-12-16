@@ -1,0 +1,30 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:5000:5000"
+
+    environment:
+      REDIS_HOST: redis
+      DATABASE_PATH: /data/shop.db
+      CHECKOUT_MODE: ${CHECKOUT_MODE:-safe}
+      RACE_DELAY_SECONDS: ${RACE_DELAY_SECONDS:-0.2}
+
+    volumes:
+      - sqlite_data:/data
+
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  redis:
+    image: redis:7-alpine
+
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  sqlite_data:
